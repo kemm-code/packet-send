@@ -1,0 +1,15 @@
+{
+  "network": {
+    "mtu": 1600,
+  },
+  "app": {
+    "title": "网络数据包播放器",
+    "width": 1000,
+    "height": 800,
+    "log_level": "info"
+  },
+  "http": {
+    "ip": "localhost",
+    "port": 8080
+  }
+}

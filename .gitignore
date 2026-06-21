@@ -1,0 +1,38 @@
+# Binaries
+bin/
+
+# Vendor
+vendor/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build artifacts
+*.exe
+*.app
+*.zip
+
+# Captured pcap files
+capture_file_*.pcap
+
+# Runtime files
+.packet-replay.lock
+
+# Docs/wiki artifacts
+.qoder/
+
+# Logs
+*.log
+
+# Config local override
+config.local.json

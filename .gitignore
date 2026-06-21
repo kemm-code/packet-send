@@ -11,6 +11,9 @@ frontend/dist/
 # macOS
 .DS_Store
 
+# SVN
+.svn/
+
 # IDE
 .idea/
 .vscode/
